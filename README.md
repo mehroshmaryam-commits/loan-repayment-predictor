@@ -80,6 +80,7 @@ User Input
 Loan Repayment Prediction
 
 
+---
 🤖 Models Used
 
 Three classification models were trained and evaluated:
@@ -105,6 +106,8 @@ Weighted F1-Score: 0.89
 
 Random Forest also achieved 90% accuracy. The Decision Tree was selected as the final model for the application.
 
+---
+
 📊 Model Evaluation
 
 The models were evaluated using:
@@ -116,6 +119,8 @@ F1-score
 Classification reports
 
 The final Decision Tree model achieved an overall accuracy of 90% on the evaluation dataset.
+
+---
 
 🔍 Feature Importance
 
@@ -136,10 +141,14 @@ Grade/Subgrade
 
 The analysis shows that employment status, debt-to-income ratio, and credit score were among the most influential features in the trained model.
 
+
+---
 📈 Exploratory Data Analysis
 
 A correlation heatmap was used to examine relationships between numerical variables and the loan repayment target.
 
+
+---
 🖥️ Graphical User Interface
 
 The project includes a graphical user interface developed using Tkinter.
@@ -158,6 +167,9 @@ Delinquency information
 
 The application then uses the trained Decision Tree model to generate a loan repayment prediction.
 
+
+---
+
 🛠️ Technologies Used
 Python
 Pandas
@@ -171,6 +183,7 @@ Seaborn
 Git
 GitHub
 
+---
 
 📁 Project Structure
 
@@ -197,6 +210,7 @@ Loan_Repayment_predictor/
 │
 ├── .gitignore
 └── README.md
+
 data/
 
 Contains the dataset used for model development.
@@ -217,6 +231,9 @@ reports/
 
 Contains visualizations and model evaluation results.
 
+
+---
+
 💾 Saved Model Components
 
 The trained Decision Tree model is stored in:
@@ -233,6 +250,7 @@ models/features.pkl
 
 These saved components allow the GUI application to use the trained model and the same preprocessing configuration when making predictions.
 
+---
 
 ▶️ How to Run
 1. Clone the repository
@@ -246,6 +264,8 @@ python gui/app.py
 
 The Loan Repayment Predictor GUI should open.
 
+---
+
 📓 Notebook
 
 The complete machine learning development process can be found in:
@@ -254,6 +274,7 @@ notebooks/loan_Repay.ipynb
 
 The notebook includes data analysis, visualization, model training, evaluation, and feature importance analysis.
 
+---
 
 🔒 Data & Privacy
 
@@ -262,6 +283,7 @@ The dataset included in this repository is intended for educational and portfoli
 Before making the repository public, ensure that the dataset does not contain personally identifiable information, confidential financial information, or data restricted from redistribution.
 
 
+---
 
 🚀 Future Improvements
 
@@ -277,6 +299,7 @@ Add a database for storing prediction records.
 Add user authentication.
 Develop an interactive loan analysis dashboard.
 
+---
 
 👩‍💻 Author
 
@@ -287,6 +310,7 @@ Data Science Student | Machine Learning & AI
 GitHub:
 https://github.com/mehroshmaryam-commits
 
+---
 
 ⭐ Project Status
 
