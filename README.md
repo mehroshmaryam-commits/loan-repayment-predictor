@@ -174,26 +174,49 @@ The loan repayment prediction GUI should open.
 
 ---
 
-📊 Model
+📊 Model Evaluation
 
-The project uses a supervised machine learning classification approach.
+Three classification models were trained and compared:
 
-The trained model is stored in:
+| Model               | Accuracy | Weighted F1-Score |
+|---                  |---:      |---:               |
+| Logistic Regression | 89%      | 0.88              |
+| Decision Tree       | 90%      | 0.89              |
+| Random Forest       | 90%      | 0.89              |
 
-models/loan_model.pkl
+Final Model
 
+The **Decision Tree classifier** was selected as the final model used by the application.
 
-The preprocessing scaler is stored in:
+It achieved:
 
-models/scaler.pkl
+- **Accuracy:** 90%
+- **Weighted Precision:** 0.91
+- **Weighted Recall:** 0.90
+- **Weighted F1-Score:** 0.89
 
+Random Forest achieved the same overall accuracy of 90%, while the Decision Tree was selected for the final application.
 
-The model's expected feature information is stored in:
+---
 
-models/features.pkl
+🔍 Feature Importance
 
-Keeping these components saved allows the GUI application to use the same preprocessing and trained model when making predictions.
+The feature importance analysis showed that several financial and employment-related variables contributed strongly to the model's predictions.
 
+The most important features included:
+
+1. Employment status — Unemployed
+2. Debt-to-income ratio
+3. Credit score
+4. Employment status — Student
+5. Employment status — Retired
+6. Total credit limit
+7. Interest rate
+8. Loan amount
+9. Installment
+10. Grade/Subgrade
+
+The results indicate that **employment status, debt-to-income ratio, and credit score** were particularly influential features in the trained model.
 ---
 
 📓 Notebook
