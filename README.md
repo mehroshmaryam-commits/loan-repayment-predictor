@@ -6,7 +6,7 @@ The project combines exploratory data analysis, machine learning model compariso
 
 ---
 
-## 📌 Project Overview
+📌 Project Overview
 
 Loan repayment prediction can help identify patterns in borrower financial and credit information and support data-driven decision making.
 
@@ -34,7 +34,7 @@ The trained model processes these features and generates a loan repayment predic
 
 ---
 
-## 🎯 Objectives
+🎯 Objectives
 
 The main objectives of this project are to:
 
@@ -49,11 +49,10 @@ The main objectives of this project are to:
 
 ---
 
-## 🧠 Machine Learning Workflow
+🧠 Machine Learning Workflow
 
 The project follows an end-to-end machine learning workflow:
 
-```text
 Dataset
    ↓
 Data Preparation
@@ -79,6 +78,8 @@ GUI Application
 User Input
    ↓
 Loan Repayment Prediction
+
+
 🤖 Models Used
 
 Three classification models were trained and evaluated:
@@ -169,7 +170,10 @@ Matplotlib
 Seaborn
 Git
 GitHub
+
+
 📁 Project Structure
+
 Loan_Repayment_predictor/
 │
 ├── data/
@@ -229,6 +233,7 @@ models/features.pkl
 
 These saved components allow the GUI application to use the trained model and the same preprocessing configuration when making predictions.
 
+
 ▶️ How to Run
 1. Clone the repository
 git clone https://github.com/mehroshmaryam-commits/loan-repayment-predictor.git
@@ -249,11 +254,14 @@ notebooks/loan_Repay.ipynb
 
 The notebook includes data analysis, visualization, model training, evaluation, and feature importance analysis.
 
+
 🔒 Data & Privacy
 
 The dataset included in this repository is intended for educational and portfolio purposes.
 
 Before making the repository public, ensure that the dataset does not contain personally identifiable information, confidential financial information, or data restricted from redistribution.
+
+
 
 🚀 Future Improvements
 
@@ -268,6 +276,8 @@ Deploy the application as a web application.
 Add a database for storing prediction records.
 Add user authentication.
 Develop an interactive loan analysis dashboard.
+
+
 👩‍💻 Author
 
 Mehrosh Maryam
@@ -276,6 +286,7 @@ Data Science Student | Machine Learning & AI
 
 GitHub:
 https://github.com/mehroshmaryam-commits
+
 
 ⭐ Project Status
 
